@@ -1,0 +1,2 @@
+# FarayThingModel
+Faray Thing Model
